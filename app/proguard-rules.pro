@@ -1,0 +1,1 @@
+-keep class com.tulia.app.service.TuliaAccessibilityService { *; }

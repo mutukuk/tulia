@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TULIA</string>
+    <string name="accessibility_service_description">Detects when you open selected apps so TULIA can show a short pause before you continue.</string>
+    <string name="overlay_permission_title">Display over other apps</string>
+    <string name="overlay_permission_body">Required to show the pause screen on top of other apps.</string>
+    <string name="accessibility_permission_title">Accessibility</string>
+    <string name="accessibility_permission_body">Required to detect when a selected app comes to the foreground.</string>
+    <string name="grant_permission">Grant</string>
+    <string name="status_ready">Ready — TULIA will pause selected apps for 3 seconds.</string>
+    <string name="status_missing_permissions">Enable both permissions below for TULIA to work.</string>
+    <string name="onboarding_title">Set up TULIA</string>
+    <string name="oem_guide_title">Keep TULIA running (%1$s)</string>
+    <string name="oem_hint_title">Phone-specific settings</string>
+    <string name="oem_hint_body">On Xiaomi, Samsung, or Tecno: allow autostart, disable battery restrictions for TULIA, and lock the app in recents if pauses stop appearing.</string>
+    <string name="pause_message">Pause</string>
+</resources>
